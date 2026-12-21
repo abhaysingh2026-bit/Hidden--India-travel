@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plan Your Trip | Hidden India</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a class="logo" href="index.html">Hidden <span>India</span></a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="explore.html">Explore</a></li>
+            <li><a href="destination.html">Destinations</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="plan.html">Plan Trip</a></li>
+            <li><a href="guide.html">Travel Guide</a></li>
+            <li><a href="about.html">About</a></li>
+        </ul>
+    </nav>
+</header>
+
+
+<main>
+    <section class="page-heading">
+        <h1>Plan Your Trip</h1>
+        <p>Use this form to write down your travel preferences.</p>
+    </section>
+
+    <form class="form-box" action="tnx.html" method="get">
+        <div class="form-group">
+            <label for="full-name">Your name:</label>
+            <input type="text" id="full-name" name="name" placeholder="Enter your name" required>
+        </div><br>
+
+        <div class="form-group">
+            <label for="email">Email address:</label>
+            <input type="email" id="email" name="email" placeholder="example@email.com" required>
+        </div><br>
+
+        <div class="form-group">
+            <label for="destination">Choose a destination:</label>
+            <select id="destination" name="destination" required>
+                <option value="">-- Select a place --</option>
+                <option>Dawki, Meghalaya</option>
+                <option>Ziro Valley, Arunachal Pradesh</option>
+                <option>Chopta, Uttarakhand</option>
+                <option>Gokarna, Karnataka</option>
+                <option>Majuli, Assam</option>
+                <option>Tirthan Valley, Himachal Pradesh</option>
+            </select>
+        </div><br>
+
+        <div class="form-group">
+            <label for="travel-date">Preferred travel date:</label>
+            <input type="date" id="travel-date" name="travel-date" required>
+        </div><br>
+
+        <div class="form-group">
+            <label for="people">Number of travellers:</label>
+            <input type="number" id="people" name="people" min="1" max="20" value="1" required>
+        </div><br>
+
+        <div class="form-group">
+            <label for="travel-type">Travel preference:</label>
+            <select id="travel-type" name="travel-type">
+                <option>Nature and sightseeing</option>
+                <option>Adventure</option>
+                <option>Culture and history</option>
+                <option>Relaxing holiday</option>
+            </select>
+        </div><br>
+
+        <div class="form-group">
+            <label for="message">Any special request?</label><br>
+            <textarea id="message" name="message" rows="4" placeholder="Write your preferences here..."></textarea>
+        </div><br>
+
+        <button class="button" type="submit">Submit Enquiry:</button>
+        <p class="form-note">Demo form: HTML and CSS do not send or save this information. A backend or form service is needed for real submissions.</p>
+    </form>
+</main>
+
+
+<footer>
+    <p><strong>Hidden India – Travel Explorer</strong></p>
+    <p>Discover beautiful places. Create unforgettable memories.</p>
+    <p>Student HTML and CSS Project</p>
+    <p align="right">&copy;Designed by-<b>ABHAY SINGH 2026B15310122</b></p>
+</footer>
+ 
+    
+
+</body>
+</html>
